@@ -5,3 +5,5 @@
 - 1 spoon of oil
 
 Mix, rest for 15 minutes, roll thin and cook in a hot pan.
+
+Sprinkle chopped rosemary over the dough before cooking.
